@@ -86,7 +86,7 @@ pairs of pants).
   An eigenvalue ratio `r` of a determinant-one matrix of trace `τ` satisfies
   `r + r⁻¹ = τ² - 2`.
 
-`two_le` excludes the empty marking: the handlebody of a bar has genus at least two (bar `45`
+`two_le_genus` excludes the empty marking: the handlebody of a bar has genus at least two (bar `45`
 uses the genus-two boundary itself, X l.1470-1471, with the theta graph: three vertices, three
 edges, two triangles).
 
@@ -99,7 +99,7 @@ structure NarrowMarking [CharZero k] (B : BarGroups) (i : Fin 3)
     (ρ : B.H i →* Matrix.SpecialLinearGroup (Fin 2) k) where
   /-- The genus of the Heegaard surface. -/
   genus : ℕ
-  two_le : 2 ≤ genus
+  two_le_genus : 2 ≤ genus
   /-- The images of `x₀ = 1, x₁, …, x_g` in `π₁ H`. -/
   word : Fin (genus + 1) → B.H i
   word_zero : word 0 = 1
@@ -129,7 +129,7 @@ def NarrowMarking.cuff [CharZero k] {B : BarGroups} {i : Fin 3}
 theorem NarrowMarking.pos [CharZero k] {B : BarGroups} {i : Fin 3}
     {ρ : B.H i →* Matrix.SpecialLinearGroup (Fin 2) k} (M : NarrowMarking B i ρ) :
     0 < 2 * M.genus - 2 ∧ 3 ≤ 3 * M.genus - 3 := by
-  have := M.two_le
+  have := M.two_le_genus
   omega
 
 /-- **The pin** (nodes I.15, I.18-I.24): matched `SL₂` representations of the three handle bars
