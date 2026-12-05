@@ -195,7 +195,7 @@ Status: todo / in-progress / done. Kind: T theorem, F field, D definition or dat
 | I.21 | Proposition 3.2(1) X l.1153-1207 | `matchingJacobian`, `MatchedPin.dense`, `.jacobian`, `MatchedPin.exists_tangent` | `Paper/MatchedPin.lean` | F, T | M | I.15-I.20 | done (`exists_tangent`), todo (pin fields) | |
 | I.22 | Proposition 3.2(2) X l.1208-1313 | `ExternalWord`, `ExternalWord.eval`, `BarGroups.piece`, `.incl`, `MatchedPin.rigid` | same, `Paper/Construction.lean` | F (C7) | L | I.17, I.20, I.21 | todo | restricted to external words (review item 1); partial results in `Paper/Characters/Matching.lean`; degree 36 on a nonempty Zariski open set proved in `GenericOpen.lean` (`exists_open_j_degree`), external inputs in `External.lean` |
 | I.23 | Prop 3.2(3), Prop 3.3 X l.1164, 1327-1414 | none | | | L | | todo | off path except through I.24 |
-| I.24 | Proposition 3.4 X l.1456-1629 | `NarrowMarking`, `MatchedPin.marking` | same | D+F | L-XL | I.21-I.23 | todo | |
+| I.24 | Proposition 3.4 X l.1456-1629 | `NarrowMarking`, `MatchedPin.marking` | same | D+F | L-XL | I.21-I.23 | todo | `NarrowMarking` restated on a triangulation with `g + 1` vertices, genus at least two, cuffs in single vertex groups (review item 9); group theory of the proof in `Paper/Characters/Marking.lean`, external inputs in `External.lean` |
 
 ### Part II (X Sections 4-6)
 
