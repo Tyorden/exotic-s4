@@ -377,5 +377,5 @@ together: `Af` is a domain containing a non-constant element and injects into `H
    `MatchedPin.exists_tangent`; F.2: `FunctorialGl2Theory.end_web`; F.21:
    `support_tensorProduct_subset`.
 9. C1: `exists_functorialGl2Theory` (owner `Lib/Gl2/`).
-10. I.17: `doubleTwistCurve_rational_constant` (owner `Paper/Characters/`; decide whether to
-    cite or prove).
+10. I.17: `Characters.DoubleTwist.rational_constant` (owner `Paper/Characters/`; decide whether
+    to cite or prove). `doubleTwistCurve_rational_constant` and its `_neg` variant follow from it.
