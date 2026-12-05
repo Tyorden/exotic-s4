@@ -4,6 +4,7 @@ import ExoticS4.Paper.Characters.Matching
 import ExoticS4.Paper.Characters.Marking
 import ExoticS4.Paper.Characters.External
 import ExoticS4.Paper.Characters.GenericOpen
+import ExoticS4.Paper.Characters.Recovery
 
 /-!
 # Section 3 of the paper: knot parameters and simultaneous characters
@@ -21,6 +22,10 @@ import ExoticS4.Paper.Characters.GenericOpen
   Luijk, elliptic surfaces, Lang–Weil, Dickson, Steinberg), stated with proof `sorry`.
 * `ExoticS4.Paper.Characters.Generic`, `GenericOpen`: the quartic invariants for generic
   parameters; the degree-36 condition holds on a nonempty Zariski open set of parameters.
+* `ExoticS4.Paper.Characters.Companion`: the algebraic half of Lemma 3.1.
+* `ExoticS4.Paper.Characters.Recovery`: irreducibility criteria, the longitude of the double-twist
+  knot, sign recovery from squared traces, and the density argument.
+* `ExoticS4.Paper.Characters.DoubleTwistCurve`: the external genus statement for both signs.
 
 The numerical certificate of Proposition 3.2 is in `ExoticS4.Certificate.Main`.
 -/
