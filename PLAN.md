@@ -142,11 +142,11 @@ Status: todo / in-progress / done. Kind: T theorem, F field, D definition or dat
 | K.0 | Bim: bimodules, dg functors as bimodules, 2-morphisms as `H^0` of the transformation tower, `barTensor` associativity | | `Lib/Strict/` | D+T | L | H.2, H.3, K.2 | todo | waits on H.2 (`barTensor.d_sq`), owned by the homological agent |
 | K.3 | generator reduction, F l.1328-1330, for split generators under the rigidity hypothesis | `LinCat.Units`, `Strict.Split`, `Coeff.Unital`, `Coeff.exists_primitive_of_generators`, `Coeff.exists_cocycle_of_generators` | `Lib/Strict/Generators.lean` | D+T | M | K.2b | done | retracts of finite sums only, `H^0` and below; no `sorry` |
 | K.3m | Morita invariance of the transformation complex for perfect hulls (cones, all degrees) | | `Lib/Strict/` | T | M | K.0 | todo | waits on H.2 |
-| F.6a | unipotence and dot-algebra lemmas, F l.1466-1491 | `Strict.natTrans_pow_eq_zero_of_distinguished`, `natTrans_pow_eq_zero_of_retract` (triangle and retract steps, done) | `Lib/Strict/Unipotent.lean` | T | S+S | K.3 | todo | triangle and retract steps done; the dot-algebra half is open and needs the arc algebras of Lemma F:2.2; now a hard dependency of K.6 (blueprint-F 5.7, decision S5) |
+| F.6a | unipotence and dot-algebra lemmas, F l.1466-1491 | `Strict.natTrans_pow_eq_zero_of_distinguished`, `natTrans_pow_eq_zero_of_retract` (triangle and retract steps, done) | `Lib/Strict/Unipotent.lean` | T | S+S | K.3 | in-progress (Route S: dot-algebra half) | triangle and retract steps done; the dot-algebra half is open and needs the arc algebras of Lemma F:2.2; now a hard dependency of K.6 (blueprint-F 5.7, decision S5) |
 | K.9 | glued categories: relative tensor product and (twisted) trace of dg bicategories | | `Lib/Strict/` | D+T | L | K.0 | todo | twisted trace for a strict automorphism is what the cable space needs (blueprint-F 5.7, S4) |
 | K.9b | excision of a disk along an arc for the planar algebra | | `Lib/Strict/` | T | M-L | K.1, K.9 | todo | blueprint-F 5.9 |
 | K.10a | `D(Sigma)`: link category of a thickened surface as a strict module over its collar categories | | `Lib/Strict/` | D+T | M | K.1, K.9 | todo | blueprint-F 5.9 item 2; this is what X l.5733-5739 uses |
-| K.1, K.4-K.8, K.10-K.12 | see blueprint-F 5.3 | | | | L-XL | | todo | S3 analysed in blueprint-F 5.9; item 4 there is open and decides whether a rectification node is needed |
+| K.1, K.4-K.8, K.10-K.12 | see blueprint-F 5.3 | | | | L-XL | | todo; S3 item 4 in-progress (Route S) | S3 analysed in blueprint-F 5.9; item 4 there is open and decides whether a rectification node is needed |
 
 ### Recognition (owner `Lib/HomotopySphere/`)
 
