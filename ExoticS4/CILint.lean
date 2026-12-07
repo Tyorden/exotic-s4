@@ -1565,6 +1565,7 @@ import ExoticS4.Paper.Manifold.BarSelfTransport
 import ExoticS4.Paper.Manifold.BarTwelveGlobalTransport
 import ExoticS4.Paper.Manifold.BarVanKampen
 import ExoticS4.Paper.Manifold.BarVanKampenCollapse
+import ExoticS4.Paper.Manifold.BarZeroThreeCableGraph
 import ExoticS4.Paper.Manifold.BarZeroThreeCollars
 import ExoticS4.Paper.Manifold.BarZeroThreeCorePair
 import ExoticS4.Paper.Manifold.BarZeroThreeGlobalTransport
@@ -1599,6 +1600,7 @@ import ExoticS4.Paper.Manifold.CableOrdinaryMarks
 import ExoticS4.Paper.Manifold.CableOrdinarySlope
 import ExoticS4.Paper.Manifold.CableSeamOneEdge
 import ExoticS4.Paper.Manifold.CableSeamSixProduct
+import ExoticS4.Paper.Manifold.CableSeamZeroLimit
 import ExoticS4.Paper.Manifold.CableSeamZeroOverlap
 import ExoticS4.Paper.Manifold.CableSectionGroup
 import ExoticS4.Paper.Manifold.CableSmoothRadius
