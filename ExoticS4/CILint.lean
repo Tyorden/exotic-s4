@@ -1692,6 +1692,8 @@ import ExoticS4.Paper.Manifold.OpenGlueNativeQuotient
 import ExoticS4.Paper.Manifold.OpenGlueStarCover
 import ExoticS4.Paper.Manifold.OpenGlueVanKampen
 import ExoticS4.Paper.Manifold.OpensGlue
+import ExoticS4.Paper.Manifold.OuterCableCapCoordinates
+import ExoticS4.Paper.Manifold.OuterCableCapSector
 import ExoticS4.Paper.Manifold.OuterMeridian
 import ExoticS4.Paper.Manifold.OuterSlots
 import ExoticS4.Paper.Manifold.PantsCuffAperture
