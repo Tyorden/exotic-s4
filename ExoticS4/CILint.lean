@@ -1823,6 +1823,8 @@ import ExoticS4.Paper.Manifold.SatelliteRegularExterior
 import ExoticS4.Paper.Manifold.SatelliteRegularPants
 import ExoticS4.Paper.Manifold.SatelliteRoundedCuff
 import ExoticS4.Paper.Manifold.SatelliteRoundedPants
+import ExoticS4.Paper.Manifold.SatelliteSelfCuffCollars
+import ExoticS4.Paper.Manifold.SatelliteSelfCuffTransitions
 import ExoticS4.Paper.Manifold.SatelliteSelfCuffs
 import ExoticS4.Paper.Manifold.SatelliteSeparatingSlit
 import ExoticS4.Paper.Manifold.SatelliteSlitBicollar
