@@ -1835,6 +1835,7 @@ import ExoticS4.Paper.Manifold.SatelliteBarMeridian
 import ExoticS4.Paper.Manifold.SatelliteBarOrientation
 import ExoticS4.Paper.Manifold.SatelliteBarVanKampen
 import ExoticS4.Paper.Manifold.SatelliteBoundaryEuler
+import ExoticS4.Paper.Manifold.SatelliteBoundaryModelEquivalence
 import ExoticS4.Paper.Manifold.SatelliteBoundaryOrientation
 import ExoticS4.Paper.Manifold.SatelliteBoundaryReturn
 import ExoticS4.Paper.Manifold.SatelliteBoundarySurface
@@ -1880,6 +1881,7 @@ import ExoticS4.Paper.Manifold.SatelliteIntrinsicBoundary
 import ExoticS4.Paper.Manifold.SatelliteIntrinsicFaces
 import ExoticS4.Paper.Manifold.SatelliteIntrinsicOuterStrips
 import ExoticS4.Paper.Manifold.SatelliteIntrinsicSelfCollars
+import ExoticS4.Paper.Manifold.SatelliteIntrinsicStandardBoundary
 import ExoticS4.Paper.Manifold.SatelliteKnotCollar
 import ExoticS4.Paper.Manifold.SatelliteLink
 import ExoticS4.Paper.Manifold.SatelliteOneHoleContour
@@ -1916,6 +1918,7 @@ import ExoticS4.Paper.Manifold.SatelliteSmoothCuffParam
 import ExoticS4.Paper.Manifold.SatelliteSmoothEmbeddedCuff
 import ExoticS4.Paper.Manifold.SatelliteSmoothNormalFrame
 import ExoticS4.Paper.Manifold.SatelliteSmoothTube
+import ExoticS4.Paper.Manifold.SatelliteStandardBoundary
 import ExoticS4.Paper.Manifold.SatelliteStandardSelfBands
 import ExoticS4.Paper.Manifold.SatelliteStrictSelfLegs
 import ExoticS4.Paper.Manifold.SatelliteThreeCollarTargets
