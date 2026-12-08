@@ -1801,6 +1801,7 @@ import ExoticS4.Paper.Manifold.SatelliteAnnulusEndpoint
 import ExoticS4.Paper.Manifold.SatelliteAnnulusTransition
 import ExoticS4.Paper.Manifold.SatelliteBandBoundary
 import ExoticS4.Paper.Manifold.SatelliteBandDisk
+import ExoticS4.Paper.Manifold.SatelliteBarAtlas
 import ExoticS4.Paper.Manifold.SatelliteBarGroups
 import ExoticS4.Paper.Manifold.SatelliteBarMeridian
 import ExoticS4.Paper.Manifold.SatelliteBarVanKampen
@@ -1812,6 +1813,7 @@ import ExoticS4.Paper.Manifold.SatelliteCompanionCoverMarking
 import ExoticS4.Paper.Manifold.SatelliteCompanionExterior
 import ExoticS4.Paper.Manifold.SatelliteCompanionSeam
 import ExoticS4.Paper.Manifold.SatelliteContourPieces
+import ExoticS4.Paper.Manifold.SatelliteCornerCompatibility
 import ExoticS4.Paper.Manifold.SatelliteCornerRounding
 import ExoticS4.Paper.Manifold.SatelliteCornerScale
 import ExoticS4.Paper.Manifold.SatelliteCuffClass
@@ -1824,6 +1826,7 @@ import ExoticS4.Paper.Manifold.SatelliteEndPantsAnnuli
 import ExoticS4.Paper.Manifold.SatelliteExteriorAtlas
 import ExoticS4.Paper.Manifold.SatelliteExteriorConnected
 import ExoticS4.Paper.Manifold.SatelliteExteriorTorusCover
+import ExoticS4.Paper.Manifold.SatelliteExteriorTransition
 import ExoticS4.Paper.Manifold.SatelliteFilling
 import ExoticS4.Paper.Manifold.SatelliteFiniteLegMatch
 import ExoticS4.Paper.Manifold.SatelliteFiniteLegNormalization
@@ -1837,6 +1840,7 @@ import ExoticS4.Paper.Manifold.SatelliteKnotCollar
 import ExoticS4.Paper.Manifold.SatelliteLink
 import ExoticS4.Paper.Manifold.SatelliteOneHoleContour
 import ExoticS4.Paper.Manifold.SatelliteOrientedTube
+import ExoticS4.Paper.Manifold.SatelliteOuterTransition
 import ExoticS4.Paper.Manifold.SatelliteRegularExterior
 import ExoticS4.Paper.Manifold.SatelliteRegularPants
 import ExoticS4.Paper.Manifold.SatelliteRoundedCuff
