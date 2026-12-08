@@ -1857,6 +1857,7 @@ import ExoticS4.Paper.Manifold.SatelliteLink
 import ExoticS4.Paper.Manifold.SatelliteOneHoleContour
 import ExoticS4.Paper.Manifold.SatelliteOrientedTube
 import ExoticS4.Paper.Manifold.SatelliteOuterTransition
+import ExoticS4.Paper.Manifold.SatellitePhysicalPolarLimit
 import ExoticS4.Paper.Manifold.SatelliteRegularExterior
 import ExoticS4.Paper.Manifold.SatelliteRegularPants
 import ExoticS4.Paper.Manifold.SatelliteRoundedCuff
@@ -1864,6 +1865,8 @@ import ExoticS4.Paper.Manifold.SatelliteRoundedPants
 import ExoticS4.Paper.Manifold.SatelliteSectorCollapse
 import ExoticS4.Paper.Manifold.SatelliteSectorMarkedCollar
 import ExoticS4.Paper.Manifold.SatelliteSectorPlane
+import ExoticS4.Paper.Manifold.SatelliteSectorPolarAngle
+import ExoticS4.Paper.Manifold.SatelliteSectorRadialInverse
 import ExoticS4.Paper.Manifold.SatelliteSectorSignedBand
 import ExoticS4.Paper.Manifold.SatelliteSectorSlitLimit
 import ExoticS4.Paper.Manifold.SatelliteSelfCuffBankImages
