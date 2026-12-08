@@ -1645,6 +1645,7 @@ import ExoticS4.Paper.Manifold.FourBarFreeBasis
 import ExoticS4.Paper.Manifold.FourBarGeometricPassages
 import ExoticS4.Paper.Manifold.FourBarHausdorff
 import ExoticS4.Paper.Manifold.FourBarMeridianSubdivision
+import ExoticS4.Paper.Manifold.FourBarNodeEndpointEscape
 import ExoticS4.Paper.Manifold.FourBarPolygonCrossings
 import ExoticS4.Paper.Manifold.FourBarPolygonWords
 import ExoticS4.Paper.Manifold.FourBarSmoothAtlas
