@@ -1352,6 +1352,7 @@ import ExoticS4.Paper.BasedPageLoops
 import ExoticS4.Paper.Characters
 import ExoticS4.Paper.Characters.ActiveLinkCharacter
 import ExoticS4.Paper.Characters.ActiveLinkFamily
+import ExoticS4.Paper.Characters.AffineRigidity
 import ExoticS4.Paper.Characters.BombieriAuxiliary
 import ExoticS4.Paper.Characters.BombieriDescent
 import ExoticS4.Paper.Characters.BombieriTwists
@@ -2009,6 +2010,7 @@ import ExoticS4.Spikes.PantsCuts
 import ExoticS4.Spikes.PlacedRoundingBirth
 import ExoticS4.Spikes.PointedSector
 import ExoticS4.Spikes.PointedSlot
+import ExoticS4.Spikes.ProductBar
 import ExoticS4.Spikes.QuotientPersistence
 import ExoticS4.Spikes.R10CrossingSign
 import ExoticS4.Spikes.RelativeBar
