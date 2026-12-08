@@ -1902,6 +1902,7 @@ import ExoticS4.Paper.Manifold.SatelliteSmoothCuffParam
 import ExoticS4.Paper.Manifold.SatelliteSmoothEmbeddedCuff
 import ExoticS4.Paper.Manifold.SatelliteSmoothNormalFrame
 import ExoticS4.Paper.Manifold.SatelliteSmoothTube
+import ExoticS4.Paper.Manifold.SatelliteStandardSelfBands
 import ExoticS4.Paper.Manifold.SatelliteStrictSelfLegs
 import ExoticS4.Paper.Manifold.SatelliteThreeCollarTargets
 import ExoticS4.Paper.Manifold.SatelliteVanKampen
