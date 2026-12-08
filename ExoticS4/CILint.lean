@@ -1676,6 +1676,7 @@ import ExoticS4.Paper.Manifold.FourPlatCapBasing
 import ExoticS4.Paper.Manifold.FourPlatChartPi1
 import ExoticS4.Paper.Manifold.FourPlatComponents
 import ExoticS4.Paper.Manifold.FourPlatCoverPresentation
+import ExoticS4.Paper.Manifold.FourPlatCrossingAnnularTurnWord
 import ExoticS4.Paper.Manifold.FourPlatCrossingArcs
 import ExoticS4.Paper.Manifold.FourPlatCrossingBandStraighten
 import ExoticS4.Paper.Manifold.FourPlatCrossingCover
@@ -1692,6 +1693,7 @@ import ExoticS4.Paper.Manifold.FourPlatCrossingSideGroups
 import ExoticS4.Paper.Manifold.FourPlatCrossingSideRetract
 import ExoticS4.Paper.Manifold.FourPlatCrossingSliceLabels
 import ExoticS4.Paper.Manifold.FourPlatCrossingSliceOrder
+import ExoticS4.Paper.Manifold.FourPlatCrossingSliceTransport
 import ExoticS4.Paper.Manifold.FourPlatCrossingSlope
 import ExoticS4.Paper.Manifold.FourPlatCrossingTransversePassages
 import ExoticS4.Paper.Manifold.FourPlatExteriorMarking
