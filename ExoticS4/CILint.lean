@@ -1814,6 +1814,9 @@ import ExoticS4.Paper.Manifold.SatelliteExteriorAtlas
 import ExoticS4.Paper.Manifold.SatelliteExteriorConnected
 import ExoticS4.Paper.Manifold.SatelliteExteriorTorusCover
 import ExoticS4.Paper.Manifold.SatelliteFilling
+import ExoticS4.Paper.Manifold.SatelliteFiniteLegMatch
+import ExoticS4.Paper.Manifold.SatelliteFiniteLegNormalization
+import ExoticS4.Paper.Manifold.SatelliteFiniteLegRadii
 import ExoticS4.Paper.Manifold.SatelliteGluedExterior
 import ExoticS4.Paper.Manifold.SatelliteGroup
 import ExoticS4.Paper.Manifold.SatelliteInnerCorner
@@ -1833,6 +1836,7 @@ import ExoticS4.Paper.Manifold.SatelliteSeparatingSlit
 import ExoticS4.Paper.Manifold.SatelliteSlitBicollar
 import ExoticS4.Paper.Manifold.SatelliteSmoothNormalFrame
 import ExoticS4.Paper.Manifold.SatelliteSmoothTube
+import ExoticS4.Paper.Manifold.SatelliteStrictSelfLegs
 import ExoticS4.Paper.Manifold.SatelliteVanKampen
 import ExoticS4.Paper.Manifold.SeamBarAttachment
 import ExoticS4.Paper.Manifold.SeamBarCollars
