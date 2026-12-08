@@ -1830,6 +1830,7 @@ import ExoticS4.Paper.Manifold.SatelliteFiniteLegRadii
 import ExoticS4.Paper.Manifold.SatelliteGluedExterior
 import ExoticS4.Paper.Manifold.SatelliteGroup
 import ExoticS4.Paper.Manifold.SatelliteInnerCorner
+import ExoticS4.Paper.Manifold.SatelliteInnerTransition
 import ExoticS4.Paper.Manifold.SatelliteInteriorComparison
 import ExoticS4.Paper.Manifold.SatelliteKnotCollar
 import ExoticS4.Paper.Manifold.SatelliteLink
