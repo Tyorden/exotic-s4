@@ -1691,6 +1691,7 @@ import ExoticS4.Paper.Manifold.MarkedAnnulusAttachment
 import ExoticS4.Paper.Manifold.MarkedBarCompletion
 import ExoticS4.Paper.Manifold.MarkedBarCompletionGroup
 import ExoticS4.Paper.Manifold.MarkedPantsSelfCusp
+import ExoticS4.Paper.Manifold.MarkedPantsSelfCuspEscape
 import ExoticS4.Paper.Manifold.MarkedPantsWord
 import ExoticS4.Paper.Manifold.MarkedSatelliteGluing
 import ExoticS4.Paper.Manifold.Monomial
@@ -1841,6 +1842,7 @@ import ExoticS4.Paper.Manifold.SeamFiveNodeBasing
 import ExoticS4.Paper.Manifold.SeamFivePuncture
 import ExoticS4.Paper.Manifold.SeamFiveStationaryProduct
 import ExoticS4.Paper.Manifold.SeamFiveStripEntry
+import ExoticS4.Paper.Manifold.SeamFiveStripRadialEscape
 import ExoticS4.Paper.Manifold.SeamFiveStripTraversal
 import ExoticS4.Paper.Manifold.SeamFourBasing
 import ExoticS4.Paper.Manifold.SeamSeven
